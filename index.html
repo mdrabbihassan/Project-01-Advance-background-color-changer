@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/f1b45c50ef.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Background Color Changer</h1>
+            <p class="subtitle">Choose from multiple methods to change the background color</p>
+            <div class="current-color">
+                Current Color: <span id="currentColorText">#f0f8ff</span>
+            </div>
+        </header>
+
+        <div class="controls">
+            <div class="control-section">
+                <div class="section-title">
+                    <i class="fas fa-palette"></i>
+                    <h2>Color Palette</h2>
+                </div>
+
+
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #ff6b6b;" data-color="#ff6b6b"></button>
+                    <button class="color-btn" style="background-color: #4ecdc4;" data-color="#4ecdc4"></button>
+                    <button class="color-btn" style="background-color: #45b7d1;" data-color="#45b7d1"></button>
+                    <button class="color-btn" style="background-color: #96ceb4;" data-color="#96ceb4"></button>
+                    <button class="color-btn" style="background-color: #ffd166;" data-color="#ffd166"></button>
+                    <button class="color-btn" style="background-color: #ef476f;" data-color="#ef476f"></button>
+                    <button class="color-btn" style="background-color: #118ab2;" data-color="#118ab2"></button>
+                    <button class="color-btn" style="background-color: #073b4c;" data-color="#073b4c"></button>
+                </div>
+
+
+                <div class="section-title">
+                    <i class="fas fa-star"></i>
+                    <h2>Preset Themes</h2>
+                </div>
+
+
+                <div class="presets">
+                    <button class="preset-btn" data-color="#f8f9fa">Light</button>
+                    <button class="preset-btn" data-color="#212529">Dark</button>
+                    <button class="preset-btn" data-color="#fefae0">Warm</button>
+                    <button class="preset-btn" data-color="#e9ecef">Gary</button>
+                    <button class="preset-btn" data-color="#d8f3dc">Nature</button>
+                </div>
+            </div>
+
+            <div class="control-section">
+                <div class="section-title">
+                    <i class="fas fa-sliders-h"></i>
+                    <h2>Custom & Gradient Colors</h2>
+                </div>
+
+                <div class="custom-color">
+                    <div class="color-picker-container">
+                        <input type="color" id="colorPicker" value="#6a11cb">
+                        <button id="customColorBtn">Apply Custom Color</button>
+                    </div>
+
+                    <div class="gradient-controls">
+                        <button class="gradient-btn" id="gradient1" style="--color1:#6a11cb; --color2: #2575fc">Blue-Purple Gradient</button>
+                        <button class="gradient-btn" id="gradient2" style="--color1:#ff416c; --color2: #ff4b2b">Blue-Purple Gradient</button>
+                        <button class="gradient-btn" id="gradient3" style="--color1:#00b09b; --color2: #96c93d">Blue-Purple Gradient</button>
+                    </div>
+
+                    <button class="reset-btn" id="resetBtn">Reset to Default</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Background Color Changer Project | Created with HTML, CSS, and JavaScript</p>
+        </footer>
+    </div>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
